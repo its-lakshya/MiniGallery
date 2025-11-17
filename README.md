@@ -1,8 +1,5 @@
 # Mini Image Gallery — Full Stack Assignment
 
-Built with **React (Vite + TypeScript + Tailwind)** and **Node.js (Express)**.  
-
-
 ## How to Run the Project
 
 Clone the repository
